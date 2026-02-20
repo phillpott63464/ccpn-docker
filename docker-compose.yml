@@ -8,7 +8,7 @@ services:
       - DISPLAY=$DISPLAY
     volumes:
       - /tmp/.X11-unix:/tmp/.X11-unix
-      - ./data:/opt/DATA
+      - ./data:/root
     stdin_open: true
     tty: true
     network_mode: host

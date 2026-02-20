@@ -40,7 +40,6 @@ RUN apt-get update && apt-get install -y \
     mesa-utils \
     && rm -rf /var/lib/apt/lists/*
 
-# Disable GPU rendering
 ENV LIBGL_ALWAYS_SOFTWARE=1
 
 CMD ["/opt/ccpn/ccpnmr/bin/analysisassign"]
